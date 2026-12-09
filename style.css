@@ -470,7 +470,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
 
 .hero-title {
   margin: 0;
-  font-family: var(--f-brush);
+  font-family: var(--f-sans); /* 文字の種類をゴシック体に統一 */
   font-size: 28px;
   font-weight: 700;
   letter-spacing: 0.025em;
@@ -551,7 +551,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
 
 .strip-value {
   margin-top: 2px;
-  font-family: var(--f-serif);
+  font-family: var(--f-sans); /* 文字の種類をゴシック体に統一 */
   font-size: 18px;
   font-weight: 700;
   line-height: 1;
@@ -596,7 +596,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
   align-items: center;
   gap: 8px;
   margin: 0;
-  font-family: var(--f-brush);
+  font-family: var(--f-sans); /* 文字の種類をゴシック体に統一 */
   font-size: 22px;
   font-weight: 700;
   letter-spacing: 0.025em;
@@ -814,7 +814,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
 
 .card-name h2 {
   margin: 0;
-  font-family: var(--f-brush);
+  font-family: var(--f-sans); /* 文字の種類をゴシック体に統一 */
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -0.025em;
@@ -855,7 +855,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
 }
 
 .plate-ch {
-  font-family: var(--f-mono);
+  font-family: var(--f-sans); /* 文字の種類をゴシック体に統一 */
   font-size: 12px;
   font-weight: 700;
   color: var(--ch);

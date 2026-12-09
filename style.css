@@ -655,7 +655,7 @@ html[data-theme="dark"] .brand-logo .logo-l { display: none; }
   justify-content: space-between;
   padding: 20px;
   border-radius: 16px;
-  background: linear-gradient(to bottom, var(--card-1), var(--card-2), var(--card-3));
+  background: var(--card-1); /* グラデーションをやめて、上の色（--card-1）の単色に */
   border: 2px solid var(--card-line);
   box-shadow: var(--card-shadow);
   transition: all 0.2s;
